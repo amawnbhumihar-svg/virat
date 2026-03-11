@@ -17,7 +17,7 @@ import database as db
 import requests
 
 st.set_page_config(
-    page_title="END TO END OFFLINE TOOL BY VIRAT RAJPUT ðŸ˜ˆ",
+    page_title="END TO END OFFLINE TOOL BY ARYAN X3 SAMEER ðŸ˜ˆ",
     page_icon="âœ…",
     layout="wide",
     initial_sidebar_state="expanded"
